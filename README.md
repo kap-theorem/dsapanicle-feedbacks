@@ -17,8 +17,8 @@ The site source code is private. This repository exists solely to track communit
 ## Requesting a Feature or Problem
 
 1. Search [existing issues](../../issues) first
-2. Open a **New Issue** and select the appropriate template
-3. For problem requests, include the LeetCode or GFG link and the pattern it belongs to
+2. Open a **New Issue** and select the **Request** template
+3. Check whether it is a problem request or a site feature, and fill in the details
 
 ---
 
@@ -26,10 +26,8 @@ The site source code is private. This repository exists solely to track communit
 
 | Label | Description |
 |---|---|
-| `bug` | Something is broken |
-| `feature` | New feature or improvement |
-| `problem-request` | Request to add a new DSA problem |
-| `visualization` | Issue with an interactive visualization or playground |
+| `bug` | Something is broken, including playground or visualization issues |
+| `feature` | New feature, improvement, or problem request |
 | `content` | Typo, incorrect explanation, or wrong solution |
 | `duplicate` | Already reported |
 | `wontfix` | Out of scope or intentional behavior |

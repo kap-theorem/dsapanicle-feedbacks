@@ -1,6 +1,6 @@
 ---
 name: Bug Report
-about: Report a broken or incorrect behavior on the site
+about: Report broken behavior, including issues with interactive playgrounds
 title: "[Bug] "
 labels: bug
 assignees: ''
@@ -8,6 +8,9 @@ assignees: ''
 
 **Page URL**
 <!-- Link to the page where the bug occurred -->
+
+**Is this a playground or visualization issue?**
+- [ ] Yes — the interactive playground/animation is broken or incorrect
 
 **What happened**
 <!-- A clear description of the bug -->
